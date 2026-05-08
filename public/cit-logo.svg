@@ -1,0 +1,19 @@
+<svg width="860" height="180" viewBox="0 0 860 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g>
+    <path d="M90 18L27 40V88C27 123 52 146 90 157C128 146 153 123 153 88V40L90 18Z" fill="none" stroke="#0650C6" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M90 18L153 40V88C153 123 128 146 90 157" stroke="#8C8E93" stroke-width="11" stroke-linejoin="round"/>
+    <circle cx="90" cy="90" r="30" fill="#040509"/>
+    <circle cx="90" cy="90" r="24" fill="#02050D"/>
+    <circle cx="99" cy="90" r="10" fill="#0039A8"/>
+    <circle cx="73" cy="74" r="8.5" fill="#FFFFFF"/>
+    <circle cx="107" cy="106" r="4.5" fill="#FFFFFF"/>
+    <rect x="130" y="50" width="12" height="12" fill="#8A8C92"/>
+    <rect x="114" y="39" width="10" height="10" fill="#003FA8"/>
+    <rect x="101" y="48" width="9" height="9" fill="#2B67CC"/>
+    <rect x="119" y="65" width="8" height="8" fill="#5F8FD8"/>
+  </g>
+
+  <text x="175" y="84" fill="#0A43B2" font-family="Inter, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="0.5">CiT</text>
+  <text x="175" y="132" fill="#4D5159" font-family="Inter, Arial, sans-serif" font-size="70" font-weight="800" letter-spacing="0.6">SOLUTIONS</text>
+  <text x="176" y="164" fill="#344A97" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="1.2">SECURE TODAY, SAFER TOMORROW</text>
+</svg>
